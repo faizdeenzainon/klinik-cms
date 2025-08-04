@@ -1,9 +1,8 @@
-package com.khalifa.clinic.controller;
+package com.khalifa.clinic.patient.controller;
 
-import com.khalifa.clinic.model.Patient;
-import com.khalifa.clinic.repository.PatientRepository;
-import com.khalifa.clinic.service.PatientService;
-import lombok.RequiredArgsConstructor;
+import com.khalifa.clinic.patient.model.Patient;
+import com.khalifa.clinic.patient.repository.PatientRepository;
+import com.khalifa.clinic.patient.service.PatientService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -11,14 +10,17 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/patients")
-@RequiredArgsConstructor
+@RequestMapping("/api/v1/patients")
 public class PatientController {
 
     private final PatientService patientService;
+    private final PatientRepository patientRepository;
 
     @Autowired
-    private PatientRepository patientRepository;
+    public PatientController(PatientService patientService, PatientRepository patientRepository) {
+        this.patientService = patientService;
+        this.patientRepository = patientRepository;
+    }
 
     @GetMapping
     public List<Patient> getAllPatients() {

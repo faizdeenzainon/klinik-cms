@@ -1,9 +1,10 @@
-package com.khalifa.clinic.model;
+package com.khalifa.clinic.patient.model;
 
 import jakarta.persistence.*;
 import lombok.*;
 
 @Entity
+@Table(name = "patient")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
