@@ -1,13 +1,12 @@
-package com.khalifa.clinic.service.impl;
+package com.khalifa.clinic.patient.service.impl;
 
-import com.khalifa.clinic.model.Patient;
-import com.khalifa.clinic.repository.PatientRepository;
-import com.khalifa.clinic.service.PatientService;
+import com.khalifa.clinic.patient.model.Patient;
+import com.khalifa.clinic.patient.repository.PatientRepository;
+import com.khalifa.clinic.patient.service.PatientService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-import java.util.Optional;
 
 @Service
 public class PatientServiceImpl implements PatientService {

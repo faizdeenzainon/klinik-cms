@@ -1,5 +1,5 @@
 // src/main/java/com/yourproject/config/WebConfig.java
-package com.khalifa.clinic.config; // ikut package kau
+package com.khalifa.clinic.common.config; // ikut package kau
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

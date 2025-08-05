@@ -1,7 +1,8 @@
-package com.khalifa.clinic.service;
+package com.khalifa.clinic.patient.service;
 
-import com.khalifa.clinic.model.Patient;
+import com.khalifa.clinic.patient.model.Patient;
 import java.util.List;
+
 
 public interface PatientService {
 
